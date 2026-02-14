@@ -1,0 +1,74 @@
+Ao mudar de pasta o vc code
+
+npm init -y
+npm install prompt-sync
+
+node desafio3.js
+
+
+
+
+
+Considerando a proposta de desafio do Bootcamp da DIO, Blip - Lógica de Programação, utilizando Javascript:
+
+
+# Escrevendo as classes de um jogo
+
+
+** O que deve ser utilizado **
+
+- Variáveis
+- Operadores
+- Laços de repetição
+- Estrututuras de decisões
+- Funções
+- Classes e objetos
+
+
+# Objetivo
+
+Crie uma classe genérica que represente um herói de uma aventura e que possua as seguintes propriedades:
+
+- nome
+- idade
+- tipo ( ex: guerreiro, mago, monge, ninja)
+
+além disso, deve ter um método chamado atacar que deve atender os seguintes requisitos:
+
+- exibir a mensagem: "O {tipo} atacou usando {ataque}")
+- onde o  {tipo} deve ser concatenando o tipo que está na propriedade da classe
+- e no {ataque} deve seguir uma descrição diferente conforme o tipo, seguindo a tabela abaixo:
+
+se mago      > No ataque exibir (usou magia)
+se guerreiro > No ataque exibir (usou espada)
+se monge     > No ataque exibir (usou artes marciais)
+se ninja     > No ataque exibir (usou shuriken)
+
+# Saída
+
+" O {tipo} atacou usando {ataque}"
+
+ex: magou atacou usando magia, guerreiro atacou usando espada
+
+Crie um texto de readme para ser colocado no repostorio do github. As técnologias utilizadas foram o linux mint versão 22 e vscode
+
+
+
+  
+git init
+git remote add origin https://github.com/rodrigodc2511/desfio3-DIO-logica.git
+git remote -v
+git add .
+git commit -m "Primeira versão do desafio 3"
+git branch -M main
+git push -u origin main
+
+
+
+ 
+Opção 2 — Repositório do GitHub já tem arquivos (README, .gitignore)
+git clone https://github.com/rodrigodc2511/desfio3-DIO-logica.git
+
+
+
+
